@@ -53,9 +53,10 @@
 
 == Приклад використання KeywordsADT ==
 
-Приклад опублікований у репозиторії за посиланням:
+Приклади опубліковані у репозиторії за посиланням:
 
-(скоро буде)
+* [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/blob/master/examples/keyword_class_usage.py|Клас тестування АДТ]]
+* [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/blob/master/main_parsing.py|Використання в самому проекті, модулі парсингу]]
 
 
 
