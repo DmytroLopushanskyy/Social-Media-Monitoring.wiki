@@ -48,19 +48,19 @@
 
 == Дистрибутив програми ==
 
-Опублікований [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/blob/master/classes/keyword.py|за цим посиланням]]
+Опублікований тут: [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/blob/master/classes/keyword.py]]
 
 == Веб-застосунок ==
 
-Опублікований [[https://newskitbot6.herokuapp.com/|за цим посиланням https://newskitbot6.herokuapp.com/]]
+Опублікований за цим посиланням: [[https://newskitbot6.herokuapp.com/]]
 
 ==  Документація по розробленому програмному забезпеченню ==
 
-Документація оформлена, опублікована в репозиторії [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/tree/master/html_documentation|за цим посиланням]]
+Документація оформлена, опублікована в репозиторії [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/tree/master/html_documentation]]
 
 ==  Відео презентація виконаного циклу домашніх завдань ==
 
-Відео опубліковано на платформі YouTube і його можна переглянути за [[https://youtu.be/HXqyc6a6WKY|цим посиланням]]
+Відео опубліковано на платформі YouTube і його можна переглянути за [[https://youtu.be/HXqyc6a6WKY]]
 
 ==  Висновки ==
 
