@@ -57,8 +57,8 @@
 
 Приклади опубліковані у репозиторії за посиланням:
 
-* [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/blob/master/examples/keyword_class_usage.py|Клас тестування АДТ]]
-* [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/blob/master/main_parsing.py|Використання в самому проекті, модулі парсингу]]
+* Клас тестування АДТ [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/blob/master/examples/keyword_class_usage.py]]
+* Використання в самому проекті, модулі парсингу [[https://github.com/DmytroLopushanskyy/Social-Media-Monitoring/blob/master/main_parsing.py]]
 
 
 
